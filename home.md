@@ -1,4 +1,4 @@
-非常欢迎来到 CMGM_UnityFrame 的 Wiki 文档!
+欢迎来到 CMGM_UnityFrame 的 Wiki 文档!
 # 导航
 
 [1.0 快速开始](https://github.com/Zen-Van/CMGM_UnityFrame/wiki/1.0-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
